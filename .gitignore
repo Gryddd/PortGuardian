@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# PyInstaller temporary files and output
+build/
+dist/
+*.spec
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Secret configuration file
+src/config.ini
